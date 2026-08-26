@@ -21,7 +21,7 @@
     </dependencies>
 
     <build>
-        <finalName>team-skeleton</finalName>
+        <finalName>team-skeleton-0.1.0</finalName>
         <plugins>
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
